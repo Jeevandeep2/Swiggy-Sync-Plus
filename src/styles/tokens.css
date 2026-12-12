@@ -1,0 +1,219 @@
+/* Sync+ Design Tokens
+ * Original brand - no Swiggy IP
+ * Adapted from dataviz reference palette for food delivery context
+ */
+
+:root {
+  /* Brand - Warm orange primary for food/appetite */
+  --brand-50: #fff4ed;
+  --brand-100: #ffe8d6;
+  --brand-200: #ffd0ac;
+  --brand-300: #ffaa77;
+  --brand-400: #ff8544;
+  --brand-500: #ff6b2e;  /* Primary brand */
+  --brand-600: #e85a26;
+  --brand-700: #c4461e;
+  --brand-800: #9d381c;
+  --brand-900: #7c2e1a;
+  --brand-950: #42140d;
+
+  /* Surface */
+  --surface-0: #ffffff;
+  --surface-1: #fafafa;
+  --surface-2: #f5f5f5;
+  --surface-3: #eeeeee;
+
+  /* Text */
+  --text-primary: #1a1a1a;
+  --text-secondary: #525252;
+  --text-tertiary: #a3a3a3;
+  --text-inverse: #ffffff;
+
+  /* Border */
+  --border-light: #e5e5e5;
+  --border-medium: #d4d4d4;
+  --border-focus: var(--brand-500);
+
+  /* Status - from dataviz palette, adapted */
+  --success: #0aac23;
+  --success-bg: #ecfdf5;
+  --warning: #fbb315;
+  --warning-bg: #fffbeb;
+  --error: #dc3c3d;
+  --error-bg: #fef2f2;
+  --info: #257de0;
+  --info-bg: #eff6ff;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Z-index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+  --z-toast: 800;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-0: #18181b;
+    --surface-1: #1f1f23;
+    --surface-2: #27272a;
+    --surface-3: #3f3f46;
+
+    --text-primary: #fafafa;
+    --text-secondary: #d4d4d8;
+    --text-tertiary: #71717a;
+
+    --border-light: #3f3f46;
+    --border-medium: #52525b;
+
+    --success: #22c55e;
+    --success-bg: #14532d;
+    --warning: #fbbf24;
+    --warning-bg: #78350f;
+    --error: #f87171;
+    --error-bg: #7f1d1d;
+    --info: #60a5fa;
+    --info-bg: #1e3a5f;
+
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Force light mode for development if needed */
+[data-theme="light"] {
+  --surface-0: #ffffff;
+  --surface-1: #fafafa;
+  --surface-2: #f5f5f5;
+  --surface-3: #eeeeee;
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #525252;
+  --text-tertiary: #a3a3a3;
+
+  --border-light: #e5e5e5;
+  --border-medium: #d4d4d4;
+
+  --success: #0aac23;
+  --success-bg: #ecfdf5;
+  --warning: #fbb315;
+  --warning-bg: #fffbeb;
+  --error: #dc3c3d;
+  --error-bg: #fef2f2;
+  --info: #257de0;
+  --info-bg: #eff6ff;
+}
+
+[data-theme="dark"] {
+  --surface-0: #18181b;
+  --surface-1: #1f1f23;
+  --surface-2: #27272a;
+  --surface-3: #3f3f46;
+
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d8;
+  --text-tertiary: #71717a;
+
+  --border-light: #3f3f46;
+  --border-medium: #52525b;
+
+  --success: #22c55e;
+  --success-bg: #14532d;
+  --warning: #fbbf24;
+  --warning-bg: #78350f;
+  --error: #f87171;
+  --error-bg: #7f1d1d;
+  --info: #60a5fa;
+  --info-bg: #1e3a5f;
+}
+
+/* Data-viz categorical palette (from dataviz skill) for charts */
+.viz-root {
+  --viz-surface: var(--surface-0);
+  --viz-text-primary: var(--text-primary);
+  --viz-text-secondary: var(--text-secondary);
+  --viz-series-1: #257de0;   /* blue */
+  --viz-series-2: #f47230;   /* orange */
+  --viz-series-3: #00b894;   /* aqua */
+  --viz-series-4: #f2a600;   /* yellow */
+  --viz-series-5: #ee7fac;   /* magenta */
+  --viz-series-6: #008a17;   /* green */
+  --viz-series-7: #6a4ce2;   /* violet */
+  --viz-series-8: #ec4647;   /* red */
+  --viz-grid: var(--border-light);
+  --viz-baseline: var(--border-medium);
+}
+
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    --viz-surface: var(--surface-0);
+    --viz-text-primary: var(--text-primary);
+    --viz-text-secondary: var(--text-secondary);
+    --viz-series-1: #338ced;
+    --viz-series-2: #e76624;
+    --viz-series-3: #00a888;
+    --viz-series-4: #d28e05;
+    --viz-series-5: #e24d8b;
+    --viz-series-6: #0aac23;
+    --viz-series-7: #9887ef;
+    --viz-series-8: #eb6263;
+    --viz-grid: var(--border-light);
+    --viz-baseline: var(--border-medium);
+  }
+}
