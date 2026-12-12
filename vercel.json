@@ -1,4 +1,5 @@
 {
+  "name": "swiggy-sync-plus",
   "rewrites": [
     {
       "source": "/(.*)",
